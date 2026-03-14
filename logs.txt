@@ -1,0 +1,8 @@
+user login success
+failed_login from admin account
+normal file opened
+possible malware detected
+backup completed
+breach suspected in server room
+another failed_login happened
+malware found on endpoint
